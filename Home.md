@@ -1,13 +1,9 @@
-# Módulo 3 R codes from and Data
-
-[HOME](https://drcruzm.github.io/mod2a/)
-
 # Clima Silver 
 
 [CLIMA](https://drcruzm.github.io/mod2a/clima2.nb.html)
 
 ## DATA
 
-[CLIMA](https://drcruzm.github.io/mod2a/clima2.nb.html)
+[Data CLIMA](https://drvcruz.s3.us-east-2.amazonaws.com/SilwoodWeather.txt)
 
 
