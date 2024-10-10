@@ -1,4 +1,4 @@
-# Módulo 3 Files
+# Módulo 3 R codes from and Data
 
 [HOME](https://drcruzm.github.io/mod2a/)
 
